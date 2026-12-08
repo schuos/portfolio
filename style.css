@@ -57,43 +57,61 @@ body.index{
         background-color: green;
         color: white;
     }
+
+    a.projects:link, a.projects:visited {
+    background-color: rgb(0, 0, 0);
+    color: rgb(170, 163, 163);
+    border: 2px solid rgb(0, 0, 0);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    }
+
+    a.projects:hover, a.index:active {
+        background-color: rgb(125, 125, 117);
+        color: rgb(55, 52, 52);
+    }
 }
 
 body.readings{
     background-color: rgb(204, 233, 220);
-    color: black;
+    color: rgb(207, 195, 195);
     font-size: 16px;
     line-height: 1.5;
 
+    
     .readings{
         width: auto;
-        padding: 100px;
-        margin: 200px;
-        border: 10px solid rgb(94, 94, 94);
-        outline: 5px dotted black;
-        
+        padding:50px;
+        margin: 50px auto;
+        border: 10px solid rgb(0, 0, 0);
+        outline: 10px dashed black;
+        background-color: rgb(89, 78, 78);
+        max-width: 700px;
     }
 
 
     h1{
-        font-size: 50px;
+        font-size: 80px;
         text-transform: uppercase;
         font-family: Arial, Helvetica, sans-serif;
         font-weight: 900;
         text-align: left;
         letter-spacing: 10px;
-        font-style: italic;
+        line-height: 0.8;
+        margin: 20px;
     }
 
     h2{
         font-family: sans-serif, Arial, Helvetica;
         text-align: center;
-        background-color: rgb(118, 144, 85);
+        background-color: rgb(143, 154, 129);
         color: rgb(255, 255, 255);
     }
 
     p {
-        font-size: 20px;
+        font-size: 12px;
         font-style: normal;
         text-align: left;
         font-family: Helvetica, arial, sans-serif;
@@ -119,7 +137,7 @@ body.readings{
         margin: 0;
         outline: none;
         padding:30px;
-        border:4px dotted black;
+        border:7px dotted black;
         margin-bottom: 20px;
     }
 
@@ -127,7 +145,7 @@ body.readings{
         margin: 0;
         outline: none;
         padding:30px;
-        border:4px dotted black;
+        border:7px dotted black;
         margin-bottom: 20px;
     }
 
@@ -135,7 +153,7 @@ body.readings{
         margin: 0;
         outline: none;
         padding:30px;
-        border:4px dotted black;
+        border:7px dotted black;
         margin-bottom: 20px;
     }
 
@@ -143,7 +161,152 @@ body.readings{
         margin: 0;
         outline: none;
         padding:30px;
-        border:4px dotted black;
+        border:7px dotted black;
         margin-bottom: 20px;
+    }
+
+    .cat{
+        position: relative;
+        left: 20px;
+        top: 30px;
+    }
+}
+
+body.semester{
+    background-color: rgb(95, 87, 75);
+    color: rgb(42, 34, 34);
+    font-size: 16px;
+    line-height: 1.5;
+
+    
+    h1{
+        font-size: 80px;
+        text-transform: uppercase;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 900;
+        text-align: left;
+        letter-spacing: 10px;
+        line-height: 0.8;
+        margin: 20px;
+    }
+
+    .semester{
+        width: auto;
+        padding:50px;
+        margin: 50px auto;
+        border: 10px solid rgb(0, 0, 0);
+        outline: 10px dashed black;
+        background-color: rgb(165, 159, 159);
+        max-width: 900px;
+        text-align: left;
+    }
+
+    .crop{
+        margin: 0;
+        outline: none;
+        padding:30px;
+        border:7px dotted black;
+        margin-bottom: 20px;
+
+        .edit1{
+            position: relative;
+            bottom: 330px;
+        }
+        
+        h1{
+            text-align: left;
+            font-size: 30px;
+            letter-spacing: 5px;
+        }
+    }
+
+    .depth{
+        margin: 0;
+        outline: none;
+        padding:30px;
+        border:7px dotted black;
+        margin-bottom: 20px;
+
+        h1{
+            text-align: left;
+            font-size: 30px;
+            letter-spacing: 5px;
+        }
+    }
+
+    .social{
+        margin: 0;
+        outline: none;
+        padding:30px;
+        border:7px dotted black;
+        margin-bottom: 20px;
+
+       h1{
+            text-align: left;
+            font-size: 30px;
+            letter-spacing: 5px;
+        }
+    }
+
+    .eye{
+        margin: 0;
+        outline: none;
+        padding:30px;
+        border:7px dotted black;
+        margin-bottom: 20px;
+
+       h1{
+            text-align: left;
+            font-size: 30px;
+            letter-spacing: 5px;
+        }
+    }
+   
+    .gifs{
+        margin: 0;
+        outline: none;
+        padding:30px;
+        border:7px dotted black;
+        margin-bottom: 20px;
+
+       h1{
+            text-align: left;
+            font-size: 30px;
+            letter-spacing: 5px;
+        }
+    }
+    
+    a.index:link, a.index:visited {
+    background-color: rgb(0, 0, 0);
+    color: rgb(170, 163, 163);
+    border: 2px solid rgb(175, 173, 144);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    }
+
+    a.index:hover, a.index:active {
+        background-color: rgb(125, 125, 117);
+        color: rgb(55, 52, 52);
+    }
+
+    a.interactive:link, a.interactive:visited {
+    background-color: rgb(0, 0, 0);
+    color: rgb(170, 163, 163);
+    border: 2px solid rgb(0, 0, 0);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: 900;
+    }
+
+    a.interactive:hover, a.interactive:active {
+        background-color: rgb(125, 125, 117);
+        color: rgb(55, 52, 52);
+    }
+   
+
     }
 }
